@@ -78,6 +78,122 @@ const PLANS: Plan[] = [
     ),
   },
   {
+    id: "stance-media",
+    title: "Stance and voice: discourse analysis with corpus tools",
+    who: "Discourse analysis, media discourse and applied linguistics classes",
+    length: "Two 50-minute tutorials",
+    outcome:
+      "Students can use Hyland's stance markers and keyness to compare two sets of texts, test a close-reading claim against a whole corpus, and explain what the numbers cannot show.",
+    steps: [
+      {
+        time: "Week 1, 0–15 min",
+        what: (
+          <>
+            Read one short opinion piece together. Using Fairclough's three dimensions (text, discourse practice, social practice), students mark
+            where the writer sounds certain, where they soften a claim and where they say “I” or “we”. Introduce Hyland's terms for these: boosters,
+            hedges and self-mention.
+          </>
+        ),
+      },
+      {
+        time: "Week 1, 15–35 min",
+        what: (
+          <>
+            On the <a href="#">home page</a>, switch between the “Hedges” and “Boosters” highlights to see the same categories marked automatically.
+            Then use <a href="#compare">Compare</a>: do learners or the model hedge more, and where does each group boost its claims?
+          </>
+        ),
+      },
+      {
+        time: "Week 1, 35–50 min",
+        what: (
+          <>
+            Groups choose an issue and two sources to compare, for example two news outlets or a news report and an opinion column on the same event.
+            Each group collects ten or more texts per source for next week, with links recorded.
+          </>
+        ),
+      },
+      {
+        time: "Week 2, 0–25 min",
+        what: (
+          <>
+            Groups load their two sets with <a href="#compare-own">Compare your own texts</a>. Which stance measures differ? Run keyness and read the
+            top key words in their concordance lines: which reflect topic, and which reflect evaluation or framing?
+          </>
+        ),
+      },
+      {
+        time: "Week 2, 25–50 min",
+        what: (
+          <>
+            Each group tests one claim from their close reading in week 1 against the whole set: does it hold, or was the first text unusual? Exit
+            task: one paragraph on what the counts showed and what only close reading could show.
+          </>
+        ),
+      },
+    ],
+    after: (
+      <>
+        Readings: Fairclough (1995) <em>Media Discourse</em>; Hyland (2005) <em>Metadiscourse</em>; Baker et al. (2008) on combining critical
+        discourse analysis and corpus linguistics. The stance word lists are English only, so for texts in other languages use keyness and
+        concordance alone.
+      </>
+    ),
+  },
+  {
+    id: "intercultural-ai",
+    title: "Culture, politeness and the machine",
+    who: "Intercultural communication, pragmatics and language classes",
+    length: "One 50-minute session",
+    outcome:
+      "Students can compare how a request or refusal is made appropriate in two languages, judge whether an AI tool reproduces those norms or flattens them, and connect the token premium to who AI tools are built for.",
+    steps: [
+      {
+        time: "0–10 min",
+        what: (
+          <>
+            Warm-up: how would you ask a lecturer for an extension, in English and in another language you know? Students note what changes: the level of
+            directness, how they address the person, the reasons given and the apologies. Link these to Brown and Levinson's idea of face.
+          </>
+        ),
+      },
+      {
+        time: "10–25 min",
+        what: (
+          <>
+            In pairs, students ask any AI chatbot to write the same request in English and in a second language, then read the two versions closely.
+            Is the second version a translation of English norms, or does it follow the politeness conventions a speaker of that language would use?
+            Speakers of the language judge first.
+          </>
+        ),
+      },
+      {
+        time: "25–40 min",
+        what: (
+          <>
+            Open <a href="#lab-5">Lab 5</a> and count the tokens in the two versions. Which language costs more to process? Discuss what a higher token
+            count means for price, for how much text fits in a model's memory, and for how well these tools tend to serve that language.
+          </>
+        ),
+      },
+      {
+        time: "40–50 min",
+        what: (
+          <>
+            Whole-class discussion: whose communicative norms do AI tools treat as the default? Exit task: one paragraph using one framework from the
+            topic, such as Holliday's small cultures or Spencer-Oatey's rapport management, to explain a difference the pair found.
+          </>
+        ),
+      },
+    ],
+    after: (
+      <>
+        Avoid treating any language as a single culture: ask students to say whose usage they are describing (their family, region or age group).
+        Readings: Brown and Levinson (1987); Spencer-Oatey (2008); Petrov et al. (2023), cited in Lab 5.
+      </>
+    ),
+  },
+  {
     id: "dh-methods",
     title: "First steps in text as data",
     who: "Undergraduate or postgraduate digital humanities, linguistics or literary studies",
