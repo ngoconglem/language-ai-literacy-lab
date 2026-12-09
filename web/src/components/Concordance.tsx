@@ -17,15 +17,18 @@ export function Concordance({
   limit = 400,
   showDoc = true,
   caption,
+  lines: given,
 }: {
-  docs: { id: string; text: string }[];
+  docs?: { id: string; text: string }[];
+  /** Precomputed lines; used instead of searching docs. */
+  lines?: Line[];
   node: string;
   limit?: number;
   showDoc?: boolean;
   caption?: string;
 }) {
   const [sort, setSort] = useState<Sort>("order");
-  const lines = useMemo(() => kwic(docs, node, 70, limit), [docs, node, limit]);
+  const lines = useMemo(() => given ?? kwic(docs ?? [], node, 70, limit), [given, docs, node, limit]);
   const sorted = useMemo(() => {
     const ls: Line[] = [...lines];
     if (sort === "right") ls.sort((a, b) => firstWord(a.right).localeCompare(firstWord(b.right)));
@@ -40,7 +43,7 @@ export function Concordance({
     <div>
       <div className="controls" style={{ margin: "8px 0" }}>
         <span className="small muted">
-          {lines.length >= limit ? `First ${limit}` : lines.length} line{lines.length === 1 ? "" : "s"}
+          {!given && lines.length >= limit ? `First ${limit}` : lines.length} line{lines.length === 1 ? "" : "s"}
           {caption ? `, ${caption}` : ""}
         </span>
         <div className="chips" role="group" aria-label="Sort concordance lines">

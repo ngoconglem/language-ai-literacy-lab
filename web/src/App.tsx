@@ -63,7 +63,7 @@ export default function App() {
           </a>
           <nav className="nav" aria-label="Main">
             {NAV.map((n) => (
-              <a key={n.key} href={n.href} aria-current={page === n.key ? "page" : undefined}>
+              <a key={n.key} href={n.href} aria-current={page === n.key || (n.key === "" && page === "fw") ? "page" : undefined}>
                 {n.label}
               </a>
             ))}
@@ -80,7 +80,7 @@ export default function App() {
           {page === "about" && <About />}
           {page === "glossary" && <Glossary key={route[1] ?? ""} focus={route[1]} />}
           {page === "analysis" && <Analysis />}
-          {!["start", "compare", "detection", "labs", "about", "glossary", "analysis"].includes(page) && <Frameworks />}
+          {!["start", "compare", "detection", "labs", "about", "glossary", "analysis"].includes(page) && <Frameworks key={route[1] ?? ""} focus={page === "fw" ? route[1] : undefined} />}
         </div>
       </main>
       <footer>

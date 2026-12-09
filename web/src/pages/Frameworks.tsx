@@ -13,9 +13,9 @@ const YEAR1 = 2018;
 type View = "map" | "timeline";
 const FIELD_SHORT = ["Discourse", "Pragmatics", "Intercultural", "Language learning"];
 
-export default function Frameworks() {
+export default function Frameworks({ focus: initial }: { focus?: string }) {
   const [view, setView] = useState<View>("map");
-  const [sel, setSel] = useState<string>("sfl");
+  const [sel, setSel] = useState<string>(initial && FRAMEWORK_BY_ID[initial] ? initial : "sfl");
   const [hover, setHover] = useState<string | null>(null);
   const [field, setField] = useState<number | null>(null);
 
@@ -156,7 +156,7 @@ export default function Frameworks() {
           </p>
           <h3>{f.name}</h3>
           <p className="fw-who">
-            {f.who} · {f.year}
+            {f.who}{/\(\d{4}\)/.test(f.who) ? "" : ` · ${f.year}`}
           </p>
           <p>{f.idea}</p>
           <p className="fw-terms">

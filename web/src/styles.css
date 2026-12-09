@@ -968,3 +968,22 @@ ol.tour p { margin: 0 0 8px; }
 .fw-links ul { margin: 6px 0 0; padding-left: 18px; }
 .fw-links li { margin-bottom: 4px; }
 .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; text-decoration-color: var(--learner); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer; }
+
+/* ---------- sample analysis ---------- */
+.corpus-table td, .corpus-table th { font-size: 0.9rem; vertical-align: top; }
+.measure-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.measure-card { text-align: left; font: inherit; color: inherit; background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 6px; }
+.measure-card[aria-pressed="true"] { border-color: var(--ink); box-shadow: 0 0 0 2px var(--mark-edge); }
+.measure-head { margin-bottom: 2px; }
+.mrow { display: grid; grid-template-columns: 150px 1fr 42px; gap: 8px; align-items: center; font-size: 0.8rem; }
+.mlabel { color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mtrack { position: relative; height: 12px; background: var(--panel); border-radius: 6px; }
+.miqr { position: absolute; top: 2px; height: 8px; border-radius: 4px; opacity: 0.75; }
+.mmed { position: absolute; top: -2px; width: 2px; height: 16px; background: var(--ink); }
+.mval { text-align: right; font-variant-numeric: tabular-nums; }
+.keychips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dialogue { border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; background: #fff; }
+.turn { margin: 0 0 6px; font-size: 0.93rem; line-height: 1.5; }
+.spk { display: inline-block; width: 1.4em; font-weight: 700; color: var(--ink-3); }
+.mwhisk { position: absolute; top: 5px; height: 2px; background: var(--rule, #ccc); }
+.mrow-gap { margin-top: 6px; }
