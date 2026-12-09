@@ -8,16 +8,16 @@ export interface GroupDef {
 }
 
 export const GROUPS: GroupDef[] = [
-  { key: "learners", label: "Learners, all", filter: (e) => e.source === "human" },
+  { key: "learners", label: "Students, all", filter: (e) => e.source === "human" },
   ...(["lower", "middle", "higher"] as const).map((b) => ({
     key: `learners-${b}`,
-    label: `Learners, ${BAND_LABEL[b].toLowerCase()}`,
+    label: `Students, ${BAND_LABEL[b].toLowerCase()}`,
     filter: (e: Essay) => e.source === "human" && e.band === b,
   })),
-  { key: "model", label: "Model, all conditions", filter: (e) => e.source === "llm" },
+  { key: "model", label: "AI, all instructions", filter: (e) => e.source === "llm" },
   ...Object.entries(CONDITION_LABEL).map(([k, v]) => ({
     key: `model-${k}`,
-    label: `Model, ${v}`,
+    label: `AI, ${v.toLowerCase()}`,
     filter: (e: Essay) => e.source === "llm" && e.condition === k,
   })),
 ];
@@ -25,7 +25,7 @@ export const GROUPS: GroupDef[] = [
 export const GROUP_BY_KEY = Object.fromEntries(GROUPS.map((g) => [g.key, g]));
 
 export const PROMPT_FILTERS = [
-  { key: "both", label: "Both prompts" },
+  { key: "both", label: "Both essay questions" },
   { key: "Distance learning", label: "Distance learning" },
   { key: "Impact of technology", label: "Impact of technology" },
 ];

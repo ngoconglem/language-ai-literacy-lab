@@ -8,6 +8,9 @@ import { Highlight } from "../components/Highlight";
 import { CorpusInput, type UserCorpus } from "../components/CorpusInput";
 import { Guide, Term } from "../components/Guide";
 
+// The four measures shown by default: vocabulary, sentence rhythm and stance (Hyland's hedges and boosters).
+const CORE = ["offListPct", "sentenceLengthCV", "hedges", "boosters"];
+
 const TERM_FOR: Record<string, string> = {
   meanWordLength: "word-length",
   mattr: "mattr",
@@ -68,6 +71,7 @@ export default function Compare({ initialMode = "builtin" }: { initialMode?: Mod
   const [a, setA] = useState("learners");
   const [b, setB] = useState("model");
   const [prompt, setPrompt] = useState("both");
+  const [showAll, setShowAll] = useState(false);
   const [ownA, setOwnA] = useState<UserCorpus>({ name: "", docs: [] });
   const [ownB, setOwnB] = useState<UserCorpus>({ name: "", docs: [] });
   const [own, setOwn] = useState("");
@@ -153,32 +157,14 @@ export default function Compare({ initialMode = "builtin" }: { initialMode?: Mod
     <>
       <h1>Compare two sets of texts</h1>
       <p className="lede">
-        Each dot is one text. The ink tick marks the group average. Every measure is simple enough to check by hand. That transparency is the
-        point: you can see exactly why two texts differ, and decide whether the difference means anything.
+        How do students and the AI differ in the words and sentences they use? Each dot is one essay, and the dark tick is the group average.
+        Where the dots overlap, the groups write alike.
       </p>
 
       <Guide title="How to use this page">
-        <ol>
-          <li>
-            <strong>Choose two groups of texts.</strong> Start with the built-in essays (learners against the AI model), or load two sets of
-            your own.
-          </li>
-          <li>
-            <strong>Scan the nine measures.</strong> Each row measures one feature of style, such as word length or how often writers hedge.
-            The plain-language sentence under each heading tells you which group scores higher and how much the groups overlap.
-          </li>
-          <li>
-            <strong>Read the texts behind the dots.</strong> Select any dot, especially one far from its group, to read that text with its
-            connectives highlighted.
-          </li>
-          <li>
-            <strong>Check the words.</strong> Further down, the key-word tables list the words that most distinguish each group. Select a
-            word to see every line it appears in.
-          </li>
-        </ol>
         <p>
-          A difference on this page describes these texts, not all learners or all AI writing. Ask what else differs between the groups:
-          the task, the topic, the writers' age, the instructions given to the model.
+          Pick two groups below. Select any dot to read that essay. Further down, the key-word tables show the words that most set the groups
+          apart. Differences describe these essays only, not all students or all AI writing.
         </p>
       </Guide>
 
@@ -215,7 +201,7 @@ export default function Compare({ initialMode = "builtin" }: { initialMode?: Mod
               </select>
             </label>
             <label className="field">
-              Prompt
+              Essay question
               <select value={prompt} onChange={(e) => setPrompt(e.target.value)}>
                 {PROMPT_FILTERS.map((p) => (
                   <option key={p.key} value={p.key}>
@@ -294,30 +280,8 @@ export default function Compare({ initialMode = "builtin" }: { initialMode?: Mod
             </div>
           </div>
 
-          <Guide title="How to read the dot charts">
-            <ul>
-              <li>
-                Each row is a <Term id="strip-plot">strip plot</Term>: one dot per text, placed along the line by its value. Further right
-                means a higher value.
-              </li>
-              <li>
-                The short dark tick across each group is the <Term id="group-average">group average</Term>. Hover over or select a dot to see
-                which text it is.
-              </li>
-              <li>
-                Look at the <strong>spread</strong>, not just the averages. If the two clouds of dots overlap, many texts in one group look like
-                texts in the other, even when the averages differ. That is why a single measure cannot tell you who wrote a text.
-              </li>
-              <li>
-                Dots far from the rest are <Term id="outlier">outliers</Term>. Read them: they often reveal a quirk of the measure (a missing
-                full stop, a switch into another language) rather than a quirk of the writer.
-              </li>
-              <li>Open “Read with caution” under each measure for its known weaknesses.</li>
-            </ul>
-          </Guide>
-
           <section aria-label="Style measures">
-            {FEATURES.map((f) => {
+            {FEATURES.filter((f) => showAll || CORE.includes(f.key)).map((f) => {
               const groups = [
                 { label: labelA, color: A_COLOR, points: sets.A.map((d) => ({ id: d.id, v: profiles.get(d.id)![f.key], detail: d.detail })) },
                 { label: labelB, color: B_COLOR, points: sets.B.map((d) => ({ id: d.id, v: profiles.get(d.id)![f.key], detail: d.detail })) },
@@ -364,6 +328,9 @@ export default function Compare({ initialMode = "builtin" }: { initialMode?: Mod
                 </div>
               );
             })}
+            <button className="chip" style={{ marginTop: 8 }} onClick={() => setShowAll(!showAll)}>
+              {showAll ? "Show the four main measures" : `Show all ${FEATURES.length} measures`}
+            </button>
           </section>
 
           {pickedDoc && (

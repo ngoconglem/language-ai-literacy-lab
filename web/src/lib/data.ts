@@ -188,7 +188,7 @@ export const FEATURES: FeatureInfo[] = [
 export const FEATURE_BY_KEY = Object.fromEntries(FEATURES.map((f) => [f.key, f])) as Record<FeatureKey, FeatureInfo>;
 
 export const CONDITION_LABEL: Record<string, string> = {
-  default: "Default instruction",
+  default: "Plain request",
   student: "“Write as a 10th-grade student”",
   concise: "“About 200 words”",
   persuade: "“Persuasive, strong thesis”",

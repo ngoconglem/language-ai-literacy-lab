@@ -4,7 +4,6 @@ import Compare from "./pages/Compare";
 import Detection from "./pages/Detection";
 import Labs from "./pages/Labs";
 import About from "./pages/About";
-import Teach from "./pages/Teach";
 import Glossary from "./pages/Glossary";
 import Start from "./pages/Start";
 import { GuideProvider, GuideToggle } from "./components/Guide";
@@ -32,13 +31,12 @@ function useRoute(): string[] {
 }
 
 const NAV = [
-  { href: "#start", key: "start", label: "Start here" },
+  { href: "#start", key: "start", label: "3-minute tour" },
   { href: "#compare", key: "compare", label: "Compare" },
-  { href: "#detection", key: "detection", label: "Why detection fails" },
-  { href: "#labs", key: "labs", label: "Labs" },
-  { href: "#teach", key: "teach", label: "Teach with it" },
-  { href: "#glossary", key: "glossary", label: "Glossary" },
-  { href: "#about", key: "about", label: "About" },
+  { href: "#detection", key: "detection", label: "Can software spot AI?" },
+  { href: "#lab-5", key: "lab5", label: "Languages and AI" },
+  { href: "#labs", key: "labs", label: "More labs" },
+  { href: "#about", key: "about", label: "About the data" },
 ];
 
 export default function App() {
@@ -47,11 +45,10 @@ export default function App() {
 
   useEffect(() => {
     const titles: Record<string, string> = {
-      start: "Start here",
+      start: "3-minute tour",
       compare: "Compare",
-      detection: "Why detection fails",
+      detection: "Can software spot AI?",
       labs: "Labs",
-      teach: "Teach with it",
       glossary: "Glossary",
       about: "About & data",
     };
@@ -67,7 +64,7 @@ export default function App() {
           </a>
           <nav className="nav" aria-label="Main">
             {NAV.map((n) => (
-              <a key={n.key} href={n.href} aria-current={page === n.key ? "page" : undefined}>
+              <a key={n.key} href={n.href} aria-current={(n.key === "lab5" ? page === "labs" && route[1] === "5" : n.key === "labs" ? page === "labs" && route[1] !== "5" : page === n.key) ? "page" : undefined}>
                 {n.label}
               </a>
             ))}
@@ -81,10 +78,9 @@ export default function App() {
           {page === "start" && <Start />}
           {page === "detection" && <Detection />}
           {page === "labs" && <Labs lab={route[1]} />}
-          {page === "teach" && <Teach />}
           {page === "about" && <About />}
           {page === "glossary" && <Glossary key={route[1] ?? ""} focus={route[1]} />}
-          {!["start", "compare", "detection", "labs", "teach", "about", "glossary"].includes(page) && <Home />}
+          {!["start", "compare", "detection", "labs", "about", "glossary"].includes(page) && <Home />}
         </div>
       </main>
       <footer>

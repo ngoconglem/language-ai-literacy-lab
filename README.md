@@ -12,14 +12,14 @@ The Language & AI Literacy Lab is an open teaching and research resource for bui
 
 | Section | What it does |
 |---|---|
+| **Home and 3-minute tour** | A plain-language summary of the study (who wrote the essays, where they come from) and three questions to explore. |
 | **Compare** | Nine interpretable style measures (lexical diversity, word length, lexical sophistication, sentence length and variation, hedges, boosters, connectives, self-mention) plotted text by text for any two groups, plus keyness with concordance lines. Use the built-in essays, or load two sets of your own texts (.txt files, a CSV with a `text` column, or pasted text) and download the measures as CSV. |
-| **Why detection fails** | A deliberately simple feature-based "AI detector". It catches 100% of default model output and flags no learners, until one prompt instruction ("write as a 10th-grade student") drops detection to 0%. Catching those essays wrongly flags 82% of learners. |
+| **Can software spot AI?** | A deliberately simple feature-based "AI detector". It catches 100% of default model output and flags no learners, until one prompt instruction ("write as a 10th-grade student") drops detection to 0%. Catching those essays wrongly flags 82% of learners. |
 | **Lab 1** | Concordance and frequency on Austen's *Persuasion* and the essay corpora. |
 | **Lab 2** | Keyness (log-likelihood, Log Ratio) and collocation (logDice, MI). |
 | **Lab 3** | Authorship attribution with Burrows' Delta on nine public-domain books. At 100 most frequent words, 69 of 69 passages have a nearest neighbour by the same author. |
 | **Lab 4** | Critical reading of an AI summary of Wentworth's letter in *Persuasion*: separating what the text says from what is said about it. |
 | **Lab 5** | How language models see your language: real OpenAI tokenisers (GPT-3, GPT-4, GPT-4o) run in the browser on Articles 1–30 of the Universal Declaration of Human Rights in 22 languages. Vietnamese needs 5.2× as many tokens as English with GPT-3's tokeniser and 1.5× with GPT-4o's; Burmese still needs 4×. |
-| **Teach with it** | Ready-to-run session plans: a 60-minute academic integrity workshop, two digital humanities tutorials, a tokenisation-and-equity session, a writing class and a research methods seminar. |
 
 Everything runs in the browser. No text a user pastes or loads from a file is sent anywhere.
 
