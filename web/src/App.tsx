@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import Frameworks from "./pages/Frameworks";
 import Analysis from "./pages/Analysis";
+import Lab from "./pages/Lab";
 import Compare from "./pages/Compare";
 import Detection from "./pages/Detection";
 import Labs from "./pages/Labs";
@@ -34,6 +35,7 @@ function useRoute(): string[] {
 const NAV = [
   { href: "#", key: "", label: "Frameworks" },
   { href: "#analysis", key: "analysis", label: "Sample analysis" },
+  { href: "#lab", key: "lab", label: "Lab" },
   { href: "#about", key: "about", label: "About the data" },
 ];
 
@@ -50,6 +52,7 @@ export default function App() {
       glossary: "Glossary",
       about: "About & data",
       analysis: "Sample analysis",
+      lab: "Lab: test your own writing",
     };
     document.title = titles[page] ? `${titles[page]} · Language & AI Literacy Lab` : "Language & AI Literacy Lab: frameworks and corpus analysis of human and AI language";
   }, [page]);
@@ -80,7 +83,8 @@ export default function App() {
           {page === "about" && <About />}
           {page === "glossary" && <Glossary key={route[1] ?? ""} focus={route[1]} />}
           {page === "analysis" && <Analysis />}
-          {!["start", "compare", "detection", "labs", "about", "glossary", "analysis"].includes(page) && <Frameworks key={route[1] ?? ""} focus={page === "fw" ? route[1] : undefined} />}
+          {page === "lab" && <Lab />}
+          {!["start", "compare", "detection", "labs", "about", "glossary", "analysis", "lab"].includes(page) && <Frameworks key={route[1] ?? ""} focus={page === "fw" ? route[1] : undefined} />}
         </div>
       </main>
       <footer>
