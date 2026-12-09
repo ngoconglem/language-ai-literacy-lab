@@ -1,0 +1,360 @@
+# LLM-generated comparison essays, second batch
+# Generator: Claude Opus 5.5 (Anthropic), generated 9 December 2026, single session, unedited.
+# Same essay questions and the same four instructions as llm_essays.txt (default, student, concise, persuade).
+# Format: === id | prompt | condition, followed by the essay text.
+
+=== LLM-DL-13 | Distance learning | default
+Few changes in education have been as sudden as the move to online classes. Now that schools know distance learning is possible, many are asking whether students should be allowed to choose it. I believe students would benefit from that choice, as long as it remains one option among several.
+
+For some students, the traditional school building is a barrier rather than a support. A student with a long bus ride, a health condition, or anxiety in crowded spaces may arrive at school already exhausted. Learning from home removes these obstacles and lets the student focus on the lesson itself.
+
+Online learning also encourages independence. When there is no teacher standing at the front of the room, students must plan their week, keep track of deadlines, and ask for help when they need it. These are habits that will matter in college and in the workplace.
+
+At the same time, distance learning has real limitations. Science labs, music, and sports are difficult to replicate on a screen. Students who struggle with motivation can easily fall behind when nobody notices they have stopped logging in. Teachers also lose many of the small signals, such as a confused look or a slumped posture, that tell them when a student needs support.
+
+The best approach is therefore a flexible one. Schools should offer distance learning to students who can show they are ready for it, check on their progress regularly, and make it easy to return to the classroom. Choice, combined with careful support, gives more students a path to success.
+
+=== LLM-DL-14 | Distance learning | default
+Imagine a student who wakes up at 5:30 every morning to catch a bus to a school forty minutes away. For that student, the chance to attend class from home could change everything. Distance learning is not the right fit for every learner, but offering it as an option would benefit many students.
+
+One major advantage is comfort and focus. At home, students can create a quiet workspace and avoid the social pressures and interruptions of a busy school day. Some students who rarely speak in class find it easier to participate through online discussion boards, where they have time to think before they respond.
+
+Another advantage is access. Online courses can give students in small or rural schools the chance to study subjects their school cannot offer, from computer science to foreign languages. They also allow students who are ill or injured to keep up with their work instead of missing weeks of instruction.
+
+Nevertheless, schools should be cautious. Learning from home requires a reliable device, a stable internet connection, and a household where studying is possible. Without these, distance learning can widen gaps between students rather than close them. Many students also rely on school for friendship, meals, and a sense of routine.
+
+In conclusion, distance learning should be offered as a choice, not imposed as a rule. With the right equipment, regular contact with teachers, and a clear path back to the classroom, students can enjoy its benefits without losing what makes school valuable.
+
+=== LLM-DL-15 | Distance learning | student
+I think students should be able to go to classes from home, but only if they really want to and they can handle it. Some people would do great with online school and some people would not, so it should be a choice.
+
+The first reason is that some students just learn better at home. In class there is a lot of noise and people talking, and it can be hard to pay attention. At home you can be in your room where it is quiet. Also you don't have to wake up super early to get ready and catch the bus, so you would be less tired and probably do better on your work.
+
+Another reason is that online classes let you go at your own speed. If the teacher records the lesson you can watch it again if you didn't understand something the first time. In a normal class if you miss something you might be too embarrassed to ask.
+
+But there are also problems with online school. It is easy to get distracted by your phone or video games when nobody is watching you. Some kids might not do any work at all. Also you don't get to see your friends as much, and that is a big part of school for a lot of people.
+
+So my opinion is that distance learning is a good idea for students who are responsible and want to try it. Schools should still have regular classes for everyone else. That way everybody can learn in the way that works best for them.
+
+=== LLM-DL-16 | Distance learning | student
+Lots of schools let students do online classes now, and I think this is mostly a good thing. Students would benefit from being able to attend classes from home because it is more flexible, but it is not perfect.
+
+One reason I think it helps is because of jobs. A lot of students my age work after school or on weekends to help their family. If they could take some classes online, they could choose when to do the work and they wouldn't have to stay up so late doing homework. My cousin did online school for a year and she said it was way less stressful.
+
+Another reason is that being home can be safer for some students. Some kids get bullied at school and they don't want to go. Online school would let them keep learning without dealing with that every day.
+
+On the other hand, I know some people would not like it. When we had online classes before, a lot of my friends turned off their cameras and didn't really pay attention. It also gets kind of lonely being by yourself all day. Teachers can't help you as easily either because they can't see if you are stuck.
+
+Overall I think schools should give students the choice. If a student wants to try online classes they should be allowed, and if it doesn't work out they can come back. Every student is different, so having more options is better than having just one.
+
+=== LLM-DL-17 | Distance learning | student
+Should students be able to go to school from home? I think yes, but there should be rules about it.
+
+The biggest benefit is that you save a lot of time. I spend almost an hour every day getting to school and back. If I could do some classes at home I could use that time to study or sleep more. Also you can wear what you want and eat when you are hungry, which makes it easier to focus.
+
+Online learning also helps students who are sick a lot. In my class there is a kid who misses school all the time because of his asthma and he is always behind. If he could log in from home he would not miss so much.
+
+But some things are better in person. It is hard to do group projects online because people don't answer messages. Science experiments and gym class don't really work on a computer. And honestly some students would just pretend to be there and not do anything.
+
+That is why I think there should be rules. Students who want to do online classes should have to keep their grades up, and if their grades drop they have to come back to regular school. This way the students who are responsible get the benefits and the ones who are not get the help they need.
+
+=== LLM-DL-18 | Distance learning | concise
+Students would benefit from the option to attend classes from home, provided the option is carefully managed. Distance learning removes long commutes, allows students with health problems to keep up, and gives shy learners new ways to participate through written discussion. Recorded lessons let students review difficult material at their own pace, and online courses can offer subjects that small schools cannot.
+
+However, distance learning only works when students have reliable technology, a quiet place to study, and the discipline to manage their time. It also reduces face-to-face contact, which matters for friendships and teamwork. Schools should therefore offer distance learning as a choice, supported by regular teacher check-ins and an easy return to in-person classes. Used in this way, it can make school more accessible without replacing the classroom.
+
+=== LLM-DL-19 | Distance learning | concise
+Attending classes from home can benefit students, but it is not suitable for everyone. Its main advantages are flexibility and access: students save travel time, can learn when they are most alert, and can take courses their local school does not offer. Students who are ill, who work, or who care for family members are especially likely to benefit.
+
+The disadvantages are equally real. Students may feel isolated, fall behind without anyone noticing, or lack a suitable device and internet connection. Practical subjects are difficult to teach online.
+
+The sensible solution is choice. Schools should let students opt into distance learning, monitor their progress closely, and keep classroom learning available. That balance captures the benefits while protecting students who need more structure.
+
+=== LLM-DL-20 | Distance learning | persuade
+Schools should give every student the option to attend classes from home. The evidence of recent years shows that, for many learners, distance learning is not a second-best substitute but a better way to learn.
+
+First, distance learning removes barriers that have nothing to do with ability. Long commutes, chronic illness, part-time work and caring responsibilities push thousands of capable students out of school each year. An online option keeps these students enrolled and learning instead of forcing them to choose between education and their circumstances.
+
+Second, distance learning builds the skills students will need after graduation. Universities and employers increasingly expect people to manage their own time, communicate in writing and collaborate through digital platforms. Students who learn online practise these skills every day.
+
+Third, online learning expands opportunity. A student in a rural town can join an advanced mathematics course taught by a specialist hundreds of miles away. A student who has fallen behind can rewatch lessons as often as needed without embarrassment.
+
+Critics argue that students will be isolated or unmotivated. These risks are real, but they are reasons to design distance learning well, not to deny it. Regular video check-ins, small online study groups and clear progress tracking can address them.
+
+Education should adapt to students, not the other way around. Offering distance learning as an option is a simple, powerful way to make school work for more young people.
+
+=== LLM-DL-21 | Distance learning | persuade
+Allowing students to attend classes from home is one of the most effective reforms schools can make today. It respects students' different needs, prepares them for modern life and makes education more resilient.
+
+Every classroom contains students who are poorly served by a single model of schooling. Some are anxious in large groups; others are bored by a pace that is too slow, or overwhelmed by one that is too fast. Distance learning allows these students to learn in a setting and at a speed that suits them, and research on self-paced learning shows that this flexibility can improve achievement.
+
+Distance learning also prepares students for the world they will enter. Remote work and online study are now normal, and students who have already learned to stay organised without constant supervision will have a clear advantage.
+
+Finally, an online option makes schools more resilient. When storms, illness or other emergencies close buildings, schools that already run distance programs can continue teaching with little disruption.
+
+Some people worry that students will lose social connection. Yet distance learning does not have to mean total isolation: students can attend in person for clubs, sports and selected classes. The goal is choice, not replacement.
+
+Schools that refuse to offer distance learning are holding on to a model designed for a different century. It is time to let students learn where they learn best.
+
+=== LLM-DL-22 | Distance learning | default
+The debate over distance learning is often framed as a contest between screens and classrooms. In reality, the question is narrower: would students benefit from having the option to learn from home? For a significant number of students, the answer is yes.
+
+Distance learning offers flexibility that traditional schooling cannot. Students can arrange their study around medical appointments, family duties or jobs, and they can work at times when they concentrate best. For students who have been suspended, hospitalised or excluded for other reasons, online classes can prevent a temporary setback from becoming a permanent gap in their education.
+
+There are academic benefits as well. Online platforms make it easy to revisit lessons, take practice quizzes and receive quick feedback. Teachers can track which activities each student has completed and target their help more precisely.
+
+Yet distance learning is demanding. It requires students to motivate themselves, and it assumes that every home has the space and technology for study. It also removes much of the informal learning that happens in corridors, clubs and conversations with classmates.
+
+For these reasons, distance learning should complement rather than replace the classroom. Schools that offer it as a supported option can reach students who would otherwise be left behind, while keeping in-person learning at the centre of school life.
+
+=== LLM-DL-23 | Distance learning | default
+Whether students should be able to attend classes from home depends on what we believe school is for. If school is mainly about delivering content, distance learning can do that well. If school is also about community and personal growth, the answer becomes more complicated. On balance, I think offering distance learning as an option is beneficial.
+
+The strongest argument for distance learning is that students differ. Some thrive in a busy classroom, while others learn best alone and in silence. Allowing students to choose how they attend respects these differences and may improve both their grades and their wellbeing.
+
+Distance learning can also reduce pressure on schools. Crowded classrooms, transport costs and teacher shortages are common problems, and a well-run online program can ease them by serving some students remotely.
+
+However, schools must be honest about the risks. Students working online can become isolated, and problems at home may go unnoticed without daily contact with teachers. Younger students in particular may not yet have the self-control that online study requires.
+
+A balanced policy would let older students choose distance learning, require regular check-ins and keep the school building open to them for activities and support. In this way, distance learning becomes a tool that widens choice rather than a shortcut that weakens education.
+
+=== LLM-DL-24 | Distance learning | default
+Distance learning gives students a choice they did not have a generation ago. I believe students benefit from this choice, because it allows education to fit around their lives, but schools must make sure it does not leave anyone behind.
+
+Online classes are especially valuable for students whose circumstances make regular attendance difficult. A teenager caring for a sick parent or living far from the nearest school can still complete a full program of study. Online learning also allows talented students to accelerate, taking advanced courses as soon as they are ready.
+
+Learning at home can improve focus as well. Without the noise of a crowded classroom, many students can concentrate for longer periods. They also gain experience in managing their own learning, which prepares them for university.
+
+The main drawback is the loss of human contact. Teachers notice when a student is struggling by watching their faces and listening to their questions, and these cues are much harder to see through a screen. Friendships and teamwork also develop more naturally in person.
+
+Distance learning should therefore be offered thoughtfully. Schools can combine online study with regular in-person sessions, assign mentors to online students and monitor their progress closely. When it is designed with care, distance learning can help more students succeed.
+
+=== LLM-DL-25 | Distance learning | student
+I think students would benefit from going to class from home, but it really depends on the person.
+
+For me personally I would like it. I get distracted easily when people are talking around me, and at home I could put on music and just do my work. I also think I would get more sleep, because I wouldn't have to get up so early for the bus. When I am tired I can't focus at all, so that would help a lot.
+
+Another good thing is that you can work at your own pace. Sometimes the class goes too fast for me, like in math, and I don't want to ask the teacher to explain again in front of everybody. Online I could watch the video again and take notes.
+
+But I also see why some people don't like it. My friend said online school was really boring because there was no one to talk to. Also some teachers are not good with technology and the classes were kind of a mess. And if your internet is bad you can't even get into the class.
+
+So in the end I think schools should let students choose. If you know you can do the work by yourself then online school is great. If you need people around to keep you on track, then regular school is probably better for you.
+
+=== LLM-DL-26 | Distance learning | student
+In my opinion students should have the choice to take classes from home. There are good things and bad things about it, but I think the good things are more important.
+
+First of all, some students have a hard time getting to school. Not everyone has a car or a parent who can drive them, and the bus can be really late. If you could log in from home you would never be late to class.
+
+Second, a lot of students feel more comfortable at home. School can be stressful with all the drama and the pressure to fit in. At home you can just focus on learning and not worry about what people think of you.
+
+There are some bad things too. It's hard to ask questions when the teacher is on a screen, and sometimes you have to wait a long time for them to answer an email. Also you miss out on fun stuff like lunch with your friends and school events.
+
+Even with these problems I still think it should be an option. Students are all different and what works for one person doesn't work for everyone. If schools gave students the choice, more people would be happy and do better in school.
+
+=== LLM-DL-27 | Distance learning | concise
+Yes, students would benefit from being able to attend classes from home, as long as it is an option rather than a requirement. Distance learning saves travel time, supports students who are ill or working, and allows learners to review recorded lessons at their own pace. It also develops independence and digital skills that are useful after school.
+
+The risks include isolation, distraction and unequal access to devices and internet. Schools can reduce these risks by providing equipment, scheduling regular contact with teachers and keeping classrooms open to students who prefer them. With these safeguards, distance learning can make education more flexible and inclusive.
+
+=== LLM-DL-28 | Distance learning | concise
+Distance learning helps some students and hinders others, so it should be optional. Students who are self-motivated, who live far from school or who have health or family responsibilities often learn well from home. Flexible schedules and recorded lessons suit their needs.
+
+Students who need structure, close supervision or social contact may struggle, and those without good technology may fall behind. A fair policy would let families choose, provide devices to those who need them and track online students' progress so that problems are caught early.
+
+=== LLM-DL-29 | Distance learning | persuade
+Every student deserves the chance to learn in the environment where they do their best work. For a growing number of young people, that environment is home, and schools should give them the option to attend classes remotely.
+
+The traditional school day was designed for convenience, not for learning. It assumes that all students learn best at the same time, in the same place and at the same speed. Decades of educational research show that this assumption is false. Distance learning lets students study when they are most alert, revisit difficult material and move ahead when they are ready.
+
+Distance learning also protects students' wellbeing. Students facing bullying, anxiety or health problems can keep learning without enduring an environment that harms them. For these students, an online option is not a luxury; it may be the difference between finishing school and dropping out.
+
+Opponents claim that online students will miss out socially. But social life does not disappear when classes move online. Students still have families, neighbours, clubs and sports, and schools can invite online students to in-person events.
+
+The choice to learn from home should not be reserved for the few. By offering distance learning to all students, schools can make education more flexible, more humane and more effective.
+
+=== LLM-DL-30 | Distance learning | persuade
+Distance learning should be available to every student because it makes education fairer. Students do not all start from the same place, and a single, rigid model of schooling rewards those whose lives already fit it.
+
+Consider the student who works evenings to support their family, or the student who lives two hours from the nearest high school. In a traditional system, these students are constantly tired, late or absent, and they are often blamed for circumstances beyond their control. Distance learning allows them to complete the same courses on a schedule that works.
+
+Online learning also opens doors that geography has kept closed. Specialist courses, experienced teachers and advanced programs are concentrated in wealthy urban schools. Distance learning can bring these opportunities to students anywhere with an internet connection.
+
+It is true that some families lack devices or reliable internet. However, the answer is to provide that access, as many districts already do, rather than to deny students a valuable option.
+
+Offering distance learning is not about abandoning the classroom. It is about recognising that one size has never fitted all, and giving students the power to choose the path that leads to their success.
+
+=== LLM-IT-13 | Impact of technology | default
+Technology is now woven into almost every part of daily life, from the way we communicate to the way we work, learn and relax. Its impact is neither entirely positive nor entirely negative. Overall, however, I believe technology has improved people's lives, provided that we use it with care.
+
+The most obvious benefit is connection. Smartphones and the internet allow families separated by distance to see and speak to each other every day. Online communities give people with rare illnesses or unusual interests a place to share experiences and support.
+
+Technology has also transformed health and safety. Medical imaging, electronic health records and wearable devices help doctors detect problems earlier and treat them more effectively. Navigation apps, weather alerts and emergency services that can locate a caller have made everyday life safer.
+
+At the same time, technology brings new problems. Many people find it difficult to put their phones down, and constant notifications can harm concentration and sleep. Social media can spread misinformation quickly and expose young people to comparison and cyberbullying. Automation may also replace some jobs faster than workers can retrain.
+
+These problems are serious, but they are largely problems of how technology is used rather than of technology itself. With thoughtful design, sensible rules and good digital habits, people can enjoy the benefits of technology while limiting its harms.
+
+=== LLM-IT-14 | Impact of technology | default
+Some people see technology as the engine of human progress, while others fear that it is making us lonelier, lazier and less free. Both views contain some truth, but I believe that the effects of technology on people's lives are mainly positive.
+
+Technology has made knowledge more accessible than ever before. A student with an internet connection can watch lectures from leading universities, read millions of books and practise a new language with an app. This access has the potential to reduce inequality in education.
+
+Technology has also made work more efficient. Tasks that once took days, such as calculating accounts or sending documents abroad, now take seconds. Many people can work from home, which saves commuting time and gives them more flexibility to care for their families.
+
+The negative effects deserve attention. Screen time has replaced some physical activity, and online platforms are designed to capture as much of our attention as possible. Personal data is collected on a massive scale, raising concerns about privacy.
+
+Nevertheless, these drawbacks can be addressed through education, regulation and personal choice. Technology is a tool, and its impact depends on the people who use it. When used wisely, it greatly enriches human life.
+
+=== LLM-IT-15 | Impact of technology | default
+It is hard to imagine modern life without technology. We use it to wake up, travel, work, shop and stay in touch with friends. Because it is so central to our lives, it is worth asking whether its overall effect is good or bad. In my view, technology has a positive effect, although it also creates challenges we must manage.
+
+One clear benefit is convenience. Online banking, shopping and government services save people time and make it easier for those with disabilities or limited mobility to manage their affairs. Translation tools help travellers and migrants communicate in unfamiliar places.
+
+Another benefit is creativity. Affordable cameras, editing software and publishing platforms allow ordinary people to make films, music and art and share them with the world. Many young people have built careers or businesses from these opportunities.
+
+The challenges are equally visible. People may spend so much time online that they neglect face-to-face relationships. Technology can also be used to spread false information, harass others or invade privacy.
+
+Overall, technology is like any powerful tool. It amplifies both our strengths and our weaknesses. The responsibility lies with individuals, families, schools and governments to make sure it is used in ways that improve people's lives.
+
+=== LLM-IT-16 | Impact of technology | student
+I think technology has a mostly positive effect on people's lives, but it also has some bad effects that people should be careful about.
+
+One good thing about technology is that it helps us talk to people who are far away. My grandparents live in another country and I can video call them every week. Before phones and the internet, people had to write letters that took weeks to get there. Now I can see their faces and talk to them right away.
+
+Technology also helps a lot with school. If I don't understand something in class I can look it up online or watch a video that explains it. There are also apps that help you study and practise for tests. My older brother used a website to learn coding and now he wants to be a programmer.
+
+But technology can also be bad. A lot of people my age are on their phones all the time, even at dinner or when they are hanging out with friends. Sometimes I stay up really late watching videos and then I am tired at school. Also there is a lot of mean stuff on social media and people can get bullied online.
+
+In conclusion, I believe technology is good for people's lives if they use it the right way. People just need to know when to put their phones down and spend time with the people around them.
+
+=== LLM-IT-17 | Impact of technology | student
+Technology is everywhere now, and I think it has good and bad effects on people. Overall I think the good effects are bigger.
+
+The first reason technology is good is that it makes life easier. You can order food, find directions, or buy things without even leaving your house. When my mom's car broke down she used her phone to call for help and find out where she was. Without technology that would have been a lot harder.
+
+The second reason is that technology helps people learn new things. On the internet you can find out about anything you are curious about. I learned how to play guitar from online videos and I didn't have to pay for lessons.
+
+However, technology also causes some problems. Some people get addicted to video games or social media and they stop doing other things like sports or homework. Also people don't talk face to face as much anymore, they just text, and I think that makes it harder to make real friends.
+
+Even though there are some problems, I think technology is mostly positive. We just have to use it in a balanced way and not let it take over our lives.
+
+=== LLM-IT-18 | Impact of technology | student
+Some people think technology is ruining our lives but I don't really agree. I think technology has a positive effect on people's lives, even though it has some negative sides.
+
+For example, technology helps people stay safe. If there is a storm coming you get an alert on your phone. If someone is in an accident they can call 911 right away. Doctors also use technology to find out what is wrong with people and help them get better faster.
+
+Technology also gives people more chances. A lot of jobs now are online, and people can work from anywhere. My aunt works from home on her computer and she can take care of my little cousin at the same time.
+
+The negative side is that people spend too much time on screens. I know I spend way too much time on my phone and sometimes I feel bad about it. Also some people use technology to do bad things like hacking or stealing information.
+
+So in my opinion technology is good overall, but people need to learn self-control. Parents and schools should teach kids how to use technology in a healthy way, so they can get the good parts without the bad parts.
+
+=== LLM-IT-19 | Impact of technology | concise
+Technology has a largely positive effect on people's lives. It connects families across distances, gives students free access to knowledge, improves healthcare through better diagnosis and treatment, and makes everyday tasks faster and more convenient.
+
+Its negative effects are real: excessive screen time, reduced face-to-face contact, online harassment, misinformation and threats to privacy. These harms, however, stem mostly from how technology is designed and used. Clear regulation, responsible design and digital literacy education can reduce them. On balance, technology improves lives when people use it deliberately rather than compulsively.
+
+=== LLM-IT-20 | Impact of technology | concise
+The impact of technology on people's lives is mixed but mainly positive. Communication, medicine, education and work have all been transformed for the better: people can contact anyone instantly, access information freely, receive faster medical care and work flexibly.
+
+The costs include distraction, sleep loss, isolation and the spread of false information, as well as job losses caused by automation. These costs should not be ignored. Still, they can be managed through personal habits, education and public policy, which suggests that technology's benefits outweigh its harms.
+
+=== LLM-IT-21 | Impact of technology | concise
+I believe technology has improved people's lives more than it has harmed them. It saves time, keeps people connected, makes learning accessible and supports medical advances that extend life. At the same time, it can encourage addiction to screens, weaken real-world relationships and expose users to privacy risks. The key is balance: technology is most beneficial when people control how they use it rather than letting it control them.
+
+=== LLM-IT-22 | Impact of technology | persuade
+Technology has done more to improve human life than any other force in modern history, and its effect on people's lives is overwhelmingly positive.
+
+Consider health. Vaccines developed with advanced laboratory technology, imaging machines that reveal disease early and digital records that prevent dangerous medication errors have added years to the average lifespan. Telehealth now brings specialist care to rural communities that once had none.
+
+Consider education. A teenager anywhere in the world can access free courses, digital libraries and tutoring tools. Knowledge that was once locked inside elite institutions is now available to anyone with a phone.
+
+Consider opportunity. Technology has created entirely new industries and allowed millions of people to start businesses, sell their work and find employment beyond their local area.
+
+Critics point to screen addiction, misinformation and privacy concerns. These are real problems, but they are problems we can solve with better design, stronger laws and digital education. They are not reasons to reject the extraordinary benefits technology provides.
+
+The question is not whether technology is good for us. It clearly is. The question is how we can make sure everyone shares in its benefits.
+
+=== LLM-IT-23 | Impact of technology | persuade
+People who claim that technology harms our lives overlook the enormous ways in which it has made life longer, safer and richer. The evidence strongly supports the view that technology has a positive effect.
+
+First, technology has made the world safer. Smoke detectors, car safety systems, earthquake warnings and emergency apps save countless lives every year. When disasters strike, social media and mobile networks help families find each other and coordinate relief.
+
+Second, technology has strengthened human connection. Far from isolating people, messaging and video platforms allow friendships and family ties to survive moves across cities and continents. Support groups online offer comfort to people who would otherwise suffer alone.
+
+Third, technology has expanded freedom. Citizens can access independent news, organise for causes they believe in and hold leaders accountable by documenting injustice.
+
+Of course, technology can be misused. But every powerful invention, from the printing press to electricity, has been misused by some. We did not abandon those inventions; we learned to use them responsibly. The same is true today.
+
+Technology is one of humanity's greatest achievements. Rather than fearing it, we should embrace it and work to ensure it serves the common good.
+
+=== LLM-IT-24 | Impact of technology | persuade
+Technology's impact on people's lives is positive, and the strongest proof is how much worse life would be without it.
+
+Without modern technology, a simple infection could be fatal, news from loved ones abroad would take weeks to arrive, and most people would have no access to higher education. Technology has changed all of this. Antibiotics, rapid communication and online learning are now part of ordinary life for billions of people.
+
+Technology also empowers individuals. People with disabilities use screen readers, voice control and mobility devices to live independently. Small farmers use mobile apps to check prices and weather, increasing their income. Young people learn skills online that lead directly to jobs.
+
+Those who argue that technology is harmful often focus on social media and screen time. These concerns deserve attention, and families and governments should act on them. However, they represent a small part of technology's influence, and they can be managed through education and regulation.
+
+When we weigh the evidence fairly, the conclusion is clear. Technology has given people longer, healthier and more connected lives, and its benefits far outweigh its costs.
+
+=== LLM-IT-25 | Impact of technology | default
+Technology shapes how people live, think and relate to one another. Its effects are complex, but I believe that, overall, technology has had a positive impact on people's lives.
+
+Technology has expanded what individuals can do. A smartphone combines a camera, a map, a library, a bank and a translator in one device. Tasks that once required experts or travel can now be completed by almost anyone in minutes.
+
+It has also improved the quality of life for many groups. Older people use video calls to stay close to grandchildren, people with hearing impairments use captioning tools, and students in remote areas join online classes.
+
+However, technology is not without cost. The pressure to be constantly available can blur the boundary between work and rest. Algorithms may show people only content that confirms their existing views, contributing to division. And not everyone has equal access, which can deepen existing inequalities.
+
+These concerns suggest that the benefits of technology are not automatic. They depend on fair access, thoughtful design and responsible use. If societies address these issues, technology will continue to improve people's lives.
+
+=== LLM-IT-26 | Impact of technology | default
+The influence of technology on people's lives has grown so quickly that it can be difficult to judge. Looking at the evidence, I believe technology's effect is positive overall, even though it brings new responsibilities.
+
+Communication is the clearest example. Messaging apps and social platforms allow people to share ideas instantly across the world. During emergencies, these tools help spread warnings and organise help.
+
+Technology has also changed the economy for the better in many ways. Online marketplaces allow small businesses to reach customers globally, and remote work has opened jobs to people who cannot relocate.
+
+On the other hand, the same technologies can be harmful. Constant connectivity can increase stress, and online spaces can be used for bullying or deception. Many people also worry about how much personal information technology companies collect.
+
+The answer is not to reject technology but to shape it. Schools can teach digital literacy, governments can protect privacy, and individuals can set limits on their own use. With these steps, technology's positive impact can continue to grow.
+
+=== LLM-IT-27 | Impact of technology | student
+I believe technology has a positive effect on people's lives, but I also think we have to be careful with it.
+
+The best thing about technology is that it makes learning easier. When I have a project I can find information in a few minutes instead of going to the library. There are also videos that explain things better than the textbook. This year I used an app to practise Spanish and it really helped me.
+
+Technology is also fun. You can play games with your friends even if they live far away, and you can watch movies and listen to any song you want. It helps people relax after a long day.
+
+But there are some bad things. People can spend hours on their phones without even noticing. I have seen my friends get upset because of things people posted about them online. And some people believe fake news they see on social media.
+
+To sum up, technology has more good effects than bad ones. If people use it for learning and staying in touch and don't let it take over their life, it can make life a lot better.
+
+=== LLM-IT-28 | Impact of technology | student
+Technology has changed people's lives a lot, and I think it is mostly in a good way.
+
+One example is in hospitals. When my little sister was born early, the hospital had machines that helped her breathe and kept her warm. The doctors said that years ago babies like her might not have survived. That shows how technology can save lives.
+
+Another example is jobs. My dad uses a computer program at work that lets him finish in a few hours what used to take all day. That means he can come home earlier and spend more time with us.
+
+There are also negative effects. Sometimes technology makes people lazy, like when they use a calculator for really easy math or let their phone remember everything for them. Also some jobs are being replaced by robots and machines, so some people lose their jobs.
+
+In my opinion the good effects are more important than the bad ones. Technology saves lives and makes things easier, and we can work on fixing the problems it causes.
+
+=== LLM-IT-29 | Impact of technology | concise
+Technology positively affects most people's lives. It improves communication, gives access to information, supports medical care and makes daily tasks more efficient. Its downsides, including distraction, reduced physical activity, cyberbullying and privacy risks, are serious but manageable. With digital literacy and sensible rules, people can keep the benefits while limiting the harms.
+
+=== LLM-IT-30 | Impact of technology | persuade
+Technology is the most powerful tool humanity has for solving its problems, and its effect on people's lives is profoundly positive.
+
+Look at how technology has transformed access to information. Fifty years ago, answering a difficult question might require a trip to a distant library. Today, anyone with a phone can find reliable information in seconds, learn new skills and educate themselves for free.
+
+Look at how technology protects people. Weather forecasting, medical devices and communication networks give people more warning, better treatment and faster help than any previous generation enjoyed.
+
+Look at how technology brings people together. Families scattered across countries share daily moments, and communities organise around common causes in ways that were impossible before.
+
+Some argue that technology isolates us or spreads harmful content. These risks exist, but they are not inevitable. They result from particular design choices and habits that we can change. Abandoning technology because of its misuse would be like abandoning cars because of reckless drivers.
+
+The benefits of technology are measurable in longer lives, greater knowledge and wider opportunity. We should continue to develop it boldly and responsibly.

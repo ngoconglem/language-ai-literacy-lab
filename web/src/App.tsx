@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import Home from "./pages/Home";
+import Frameworks from "./pages/Frameworks";
+import Analysis from "./pages/Analysis";
 import Compare from "./pages/Compare";
 import Detection from "./pages/Detection";
 import Labs from "./pages/Labs";
@@ -31,11 +32,8 @@ function useRoute(): string[] {
 }
 
 const NAV = [
-  { href: "#start", key: "start", label: "3-minute tour" },
-  { href: "#compare", key: "compare", label: "Compare" },
-  { href: "#detection", key: "detection", label: "Can software spot AI?" },
-  { href: "#lab-5", key: "lab5", label: "Languages and AI" },
-  { href: "#labs", key: "labs", label: "More labs" },
+  { href: "#", key: "", label: "Frameworks" },
+  { href: "#analysis", key: "analysis", label: "Sample analysis" },
   { href: "#about", key: "about", label: "About the data" },
 ];
 
@@ -51,8 +49,9 @@ export default function App() {
       labs: "Labs",
       glossary: "Glossary",
       about: "About & data",
+      analysis: "Sample analysis",
     };
-    document.title = titles[page] ? `${titles[page]} · Language & AI Literacy Lab` : "Language & AI Literacy Lab: Linguistic analysis of human and AI writing";
+    document.title = titles[page] ? `${titles[page]} · Language & AI Literacy Lab` : "Language & AI Literacy Lab: frameworks and corpus analysis of human and AI language";
   }, [page]);
 
   return (
@@ -64,7 +63,7 @@ export default function App() {
           </a>
           <nav className="nav" aria-label="Main">
             {NAV.map((n) => (
-              <a key={n.key} href={n.href} aria-current={(n.key === "lab5" ? page === "labs" && route[1] === "5" : n.key === "labs" ? page === "labs" && route[1] !== "5" : page === n.key) ? "page" : undefined}>
+              <a key={n.key} href={n.href} aria-current={page === n.key ? "page" : undefined}>
                 {n.label}
               </a>
             ))}
@@ -80,7 +79,8 @@ export default function App() {
           {page === "labs" && <Labs lab={route[1]} />}
           {page === "about" && <About />}
           {page === "glossary" && <Glossary key={route[1] ?? ""} focus={route[1]} />}
-          {!["start", "compare", "detection", "labs", "about", "glossary"].includes(page) && <Home />}
+          {page === "analysis" && <Analysis />}
+          {!["start", "compare", "detection", "labs", "about", "glossary", "analysis"].includes(page) && <Frameworks />}
         </div>
       </main>
       <footer>
@@ -90,7 +90,8 @@ export default function App() {
             <a href="https://research.monash.edu/en/persons/cong-ngo/">Dr Cong Ngo</a>. Code MIT; data under their own licences.
           </span>
           <span>
-            <a href={REPO_URL}>Source code and Python notebooks</a>
+            Earlier labs: <a href="#compare">compare</a>, <a href="#detection">AI detector test</a>,{" "}
+            <a href="#lab-5">tokens in 22 languages</a>, <a href="#labs">all labs</a> · <a href={REPO_URL}>Source code</a>
           </span>
         </div>
       </footer>

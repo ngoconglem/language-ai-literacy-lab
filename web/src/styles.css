@@ -946,3 +946,25 @@ ol.tour > li::before {
 ol.tour h2 { font-size: 1.45rem; margin: 0 0 6px; }
 ol.tour p { margin: 0 0 8px; }
 .tour-time { font-family: var(--sans); font-size: 0.85rem; color: var(--ink-3); font-weight: 400; margin-left: 6px; white-space: nowrap; }
+
+/* ---------- frameworks map ---------- */
+.fw-toolbar { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 8px 0 14px; }
+.fw-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
+@media (max-width: 900px) { .fw-layout { grid-template-columns: 1fr; } }
+.fw-canvas svg { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 10px; background: #fff; }
+.fw-band-label { font: 700 11px var(--sans); letter-spacing: 0.08em; }
+.fw-node-label { font: 500 12.5px var(--sans); fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.fw-axis { font: 400 11px var(--sans); fill: var(--ink-3); }
+.fw-node:focus-visible circle { stroke: var(--focus); }
+.fw-legend span { margin-right: 10px; white-space: nowrap; }
+.fw-card { border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; background: var(--panel); font-size: 0.95rem; position: sticky; top: 84px; }
+.fw-card h3 { font-size: 1.6rem; margin: 2px 0 2px; }
+.fw-card p { margin: 0 0 10px; }
+.fw-kicker { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin: 0; }
+.fw-who { color: var(--ink-2); font-size: 0.88rem; }
+.fw-terms { display: flex; flex-wrap: wrap; gap: 6px; }
+.fw-term { background: #fff; border: 1px solid var(--rule); border-radius: 999px; padding: 1px 10px; font-size: 0.82rem; }
+.fw-example { background: #fff; border-left: 3px solid var(--mark-edge); padding: 8px 10px; border-radius: 4px; }
+.fw-links ul { margin: 6px 0 0; padding-left: 18px; }
+.fw-links li { margin-bottom: 4px; }
+.linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; text-decoration-color: var(--learner); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer; }
